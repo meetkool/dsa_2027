@@ -1,6 +1,8 @@
 #include <bits/stdc++.h>
 using namespace std;
 
+// https://docs.google.com/document/d/1yJFPw0mq8MxTnVzKtRrQQcGkm1RYB5_5LHuwafb5Cbw/edit?tab=t.0
+
 int main() {
     int n=6;
 	for(int i =0;n>i ;i++){
